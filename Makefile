@@ -2,7 +2,7 @@
 
 run:
 	docker-compose up --build -d
-	@echo "Service is running at http://localhost:8080"
+	@echo "Запустили сервер на http://localhost:8080 =)"
 
 stop:
 	docker-compose down
